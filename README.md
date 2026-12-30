@@ -21,10 +21,10 @@
 
 ---
 
-### 🛠️ Linguagens & Ferramentas (GIFs)
+### 🛠️ Linguagens & Ferramentas
 
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="60" alt="Python / Moving Logo" />
+  <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="60" alt="Moving Logo" />
   <img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="60" alt="Moving Logo" />
   <img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="60" alt="Moving Logo" />
   <img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="60" alt="Moving Logo" />
@@ -48,8 +48,7 @@
 ### 📊 Estatísticas do GitHub
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=daniellealfredo&show_icons=true&theme=dark&hide_border=true&title_color=62F785&icon_color=62F785" alt="Danielle's GitHub stats" height="165" />
-  <img src="https://user-images.githubusercontent.com/74038190/221352987-68da234d-4d62-4e9d-9d7f-098dc657c2dc.gif" width="165" alt="3D Cool Statistics" />
+  <img src="https://raw.githubusercontent.com/daniellealfredo/gif-terminal/main/output.gif" alt="Terminal GitHub Stats" width="100%" />
 </div>
 
 ---
@@ -60,7 +59,7 @@
   <a href="mailto:daniellesoaresleite@gmail.com">
     <img loading="lazy" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-  <a href="https://www.linkedin.com/in/daniellealfredo/" target="_blank">
+  <a href="https://www.linkedin.com/in/daniellealfredos/" target="_blank">
     <img loading="lazy" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </div>
