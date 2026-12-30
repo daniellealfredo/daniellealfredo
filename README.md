@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=20&pause=1000&color=62F785&background=95AEFF00&center=true&vCenter=true&width=550&lines=%F0%9F%91%8B+Ol%C3%A1!+Bem-vindo(a)+ao+meu+perfil!;Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%7C+Ex-Agronomia;Rob%C3%B3tica+%E2%80%A2+Ci%C3%AAncia+de+Dados+%E2%80%A2+Gen%C3%A9tica" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=20&pause=1000&color=62F785&background=95AEFF00&center=true&vCenter=true&width=550&lines=%F0%9F%91%8B+Ol%C3%A1!+Bem-vindo(a)+ao+meu+perfil!;Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%7C+Agronomia;Rob%C3%B3tica+%E2%80%A2+Ci%C3%AAncia+de+Dados+%E2%80%A2+Gen%C3%A9tica" alt="Typing SVG" />
   </a>
   <br>
   <img src="tratorzinho.gif" alt="trator" width="90" />
@@ -15,7 +15,7 @@
 - 💻 Atualmente estudante de **Ciência da Computação**
 - 🌾 Ex-estudante de **Agronomia** (unindo o conhecimento do campo com a tecnologia!)
 - 🤖 Entusiasta em **Robótica** e automação
-- 📊 Aprendendo sobre **Ciência de Dados**, **Visão Computacional**, **Genética** e novas ferramentas
+- 📊 Aprendendo sobre **Ciência de Dados**, **Visão Computacional**, **Genética**, **Estatística** e novas ferramentas
 
 <br clear="right"/>
 
@@ -55,7 +55,7 @@
 
 ### 📫 Contato
 
-<div align="left">
+<div align="center">
   <a href="mailto:daniellesoaresleite@gmail.com">
     <img loading="lazy" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
